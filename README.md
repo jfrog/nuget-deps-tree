@@ -78,7 +78,7 @@ To build the plugin sources, please follow these steps:
 ```
 npm i && npm pack
 ```
-If you'd like run the nuget-deps-tree tests, run the following command:
+If you'd like to run the nuget-deps-tree tests, run the following command:
 ```
 npm t
 ```
