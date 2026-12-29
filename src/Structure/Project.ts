@@ -57,7 +57,7 @@ export class ProjectBuilder {
     }
 
     /**
-     * Creates a dependency tree for project, using it's extractor.
+     * Creates a dependency tree for project, using its extractor.
      * @returns project's dependency tree.
      */
     public createDependencyTree(): DependencyTree[] {

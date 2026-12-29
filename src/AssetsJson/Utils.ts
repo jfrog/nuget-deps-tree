@@ -10,7 +10,7 @@ import { assetsFileName } from './Extractor';
 export class AssetsUtils {
     /**
      * Get array of all the root dependencies of the project.
-     * @returns array of the ids' of all root dependencies
+     * @returns array of the ids of all root dependencies
      */
     public static getDirectDependencies(assets: any): string[] {
         const directDependencies: string[] = [];
@@ -71,7 +71,7 @@ export class AssetsUtils {
 
     /**
      * Get map of the dependencies relations map.
-     * @returns dependencies ids' and an array of their dependencies ids'
+     * @returns dependencies ids and an array of their dependencies ids
      */
     public static getChildrenMap(assets: any): CaseInsensitiveMap<string[]> {
         const dependenciesRelations: CaseInsensitiveMap<string[]> = new CaseInsensitiveMap<string[]>();
@@ -96,7 +96,7 @@ export class AssetsUtils {
     }
 
     /**
-     * Parses a dependency for it's id and version.
+     * Parses a dependency for its id and version.
      * @param dependency.
      * @returns id and version as array.
      */
@@ -110,7 +110,7 @@ export class AssetsUtils {
 
     /**
      * If the package is included in the targets section of the assets.json file,
-     * then this is a .NET dependency that shouldn't be included in the dependencies list (it come with the SDK).
+     * then this is a .NET dependency that shouldn't be included in the dependencies list (it comes with the SDK).
      * Those files are located in the NuGetFallbackFolder directory.
      * @param assets - assets json object.
      * @param nugetPackageName - name of the package.

@@ -78,7 +78,7 @@ export class PackagesExtractor implements Extractor {
      * Get direct dependencies using DFS on all dependencies and children map.
      * @param allDependencies
      * @param childrenMap
-     * @returns array of the ids' of all root dependencies
+     * @returns array of the ids of all root dependencies
      */
     public getDirectDependencies(
         allDependencies: CaseInsensitiveMap<DependencyDetails>,
@@ -185,12 +185,12 @@ export class PackagesExtractor implements Extractor {
             const id: string = nuget.id;
             const version: string = nuget.version;
 
-            // First lets check if the original version exists within the file system:
+            // First let's check if the original version exists within the file system:
             let pack: NugetPackage | undefined = this.createNugetPackage(globalPackagesCache, id, version);
             if (!pack) {
-                // If doesn't exist lets build the array of alternative versions.
+                // If doesn't exist let's build the array of alternative versions.
                 const alternativeVersions: string[] = this.createAlternativeVersionForms(version);
-                // Now lets do a loop to run over the alternative possibilities.
+                // Now let's do a loop to run over the alternative possibilities.
                 for (const v of alternativeVersions) {
                     pack = this.createNugetPackage(globalPackagesCache, id, v);
                     if (pack) {

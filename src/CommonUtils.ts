@@ -187,7 +187,7 @@ export class CommonUtils {
     }
 
     /**
-     * Get a property in path from object, throw if doesn't exists.
+     * Get a property in path from object, throw if it doesn't exist.
      * @param obj - object to extract property from.
      * @param propertyPath - property's path in object.
      * @param objectName - object name, to print in error message if needed.
@@ -215,7 +215,7 @@ export class CommonUtils {
     /**
      * Parse content from xml file to an object.
      * Parsing is done in arrayMode, to always parse tags as arrays excluding leaf nodes.
-     * Might throw arrow, call is responsible to catch if needed.
+     * Might throw error, caller is responsible to catch if needed.
      * @param xmlContent.
      * @returns parsed xml object.
      */

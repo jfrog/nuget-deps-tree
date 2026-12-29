@@ -99,7 +99,7 @@ export class Solution {
                 this.loadProject(parsed.projectName, parsed.csprojPath);
             } catch (error) {
                 log.error(
-                    "Failed parsing and loading project '%s' from solution %s': %s",
+                    "Failed parsing and loading project '%s' from solution '%s': %s",
                     project,
                     this._filePath,
                     error
@@ -146,7 +146,7 @@ export class Solution {
 
         // If no dependencies source was found, we will skip the current project.
         if (!dependenciesSource) {
-            log.debug('Project dependencies was not found for project: %s', projectName);
+            log.debug('Project dependencies were not found for project: %s', projectName);
         }
 
         // Create a project builder with an extractor. If successful, add to projects list.
@@ -157,7 +157,7 @@ export class Solution {
     }
 
     /**
-     * Parses the project's details from it's declaration line in the solution file.
+     * Parses the project's details from its declaration line in the solution file.
      * @param projectLine - declaration line of the project in the solution file.
      * @param solutionDir
      * @returns parsed project object, with the project's name and path.
@@ -175,7 +175,7 @@ export class Solution {
 
         const projectName: string = this.removeQuotes(projectInfo[0]);
         // In case we are running on a non-Windows OS,
-        // the solution root path and the relative path to csproj file might used different path separators.
+        // the solution root path and the relative path to csproj file might use different path separators.
         // We want to make sure we will get a valid path after we join both parts,
         // so we will replace the csproj separators.
         projectInfo[1] = CommonUtils.fixSeparatorsToMatchOs(projectInfo[1]);
